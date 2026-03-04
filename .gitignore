@@ -1,0 +1,5 @@
+node_modules/
+Backend/node_modules/
+Frontend/node_modules/
+Frontend/skilltracker/node_modules/
+.env
